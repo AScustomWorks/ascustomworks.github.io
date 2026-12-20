@@ -1,4 +1,6 @@
-*Mosaic* is a four-lane CV sequencer made to move the knobs of your effects in time with the music: a filter that talks, a tremolo that changes rhythm, a delay that jumps between divisions.
+*Mosaic* is a four-lane CV and gate sequencer.
+Its size and tools are made to move the knobs of your effects in time with the music: a filter that talks, a tremolo that changes rhythm, a delay that jumps between divisions.
+It also plays melodies and bass lines: the Notes display shows note names, and with 8 scenes of 16 steps you get up to 128 different steps, and up to 256 steps in a row with the 16 blocks of the chain.
 You draw the steps on the screen, store up to 8 scenes and play them one after another with a programmable chain.
 
 *Mosaic* follows an external clock; it has no clock of its own.
