@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AS FX Vol. 1 - Big Bang | AS Custom Works</title>
+  <meta name="description" content="AS FX Vol. 1 - Big Bang: a stereo effects pedalboard for VCV Rack by AS Custom Works.">
+  <link rel="icon" href="img/logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #0d0e10;
+      --panel: rgba(34, 35, 37, 0.92);
+      --text: #f2f2f2;
+      --muted: #9a9a9a;
+      --title: #c0463b;
+      --link: #f0b27a;
+    }
+    * { box-sizing: border-box; }
+    html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+    body {
+      margin: 0;
+      font-family: "Source Sans 3", "Helvetica Neue", Arial, sans-serif;
+      color: var(--text);
+      background: var(--bg) url("img/bg.jpg") center top / cover fixed no-repeat;
+      line-height: 1.55;
+    }
+    a { color: var(--link); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .wrap { max-width: 1240px; margin: 0 auto; padding: 0 16px; }
+
+    header { text-align: center; padding: 32px 0 16px; }
+    header img { width: 200px; max-width: 60%; height: auto; }
+    nav { display: flex; justify-content: flex-end; gap: 20px; margin-top: 16px; font-size: 1.1rem; }
+    nav a { color: var(--text); }
+    nav a[aria-current] { color: var(--link); }
+
+    section {
+      background: var(--panel);
+      margin: 24px 0;
+      padding: 28px 32px;
+      text-align: center;
+    }
+    h1, h2 { color: var(--title); font-weight: 700; margin: 0 0 12px; }
+    h1 { font-size: 1.75rem; }
+    h2 { font-size: 1.6rem; }
+    section p { font-weight: 600; font-size: 1.15rem; margin: 0; }
+    .hl { color: var(--title); }
+
+    .modules { padding: 28px 20px; }
+    /* flex-grow = aspect ratio of each image, so both rows end at the same height */
+    .module-imgs { display: flex; gap: 20px; align-items: flex-start; }
+    .module-imgs img { display: block; width: 100%; height: auto; min-width: 0; }
+    .module-imgs .fx { flex: 1 1 0; }
+
+    .download { text-align: center; }
+    .download h2 { margin: 0; font-size: 1.15rem; }
+    .download h2 a { color: var(--link); }
+
+    .changelog { text-align: left; }
+    .changelog h2 { text-align: center; }
+    .changelog h3 { color: var(--link); font-size: 1.3rem; margin: 16px 0 4px; }
+    .changelog h4 { color: var(--title); font-size: 1.15rem; margin: 20px 0 6px; }
+    .changelog p, .changelog li { font-weight: 400; font-size: 1.05rem; }
+    .changelog ul { list-style: none; margin: 0; padding: 0; }
+    .changelog li { margin: 0 0 10px; }
+
+    .links { text-align: center; font-size: 1.1rem; margin: 24px 0; }
+    .links p { margin: 4px 0; }
+
+    footer { text-align: center; color: var(--muted); padding: 48px 0 32px; }
+
+    @media (max-width: 640px) {
+      nav { justify-content: center; }
+      section { padding: 20px 16px; }
+      h1 { font-size: 1.4rem; }
+      h2 { font-size: 1.3rem; }
+      section p { font-size: 1rem; }
+      .download h2 { font-size: 1rem; }
+      .module-imgs { flex-direction: column; }
+      .module-imgs .fx { flex: none; }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <img src="img/logo.png" alt="AS Custom Works" width="200" height="170">
+      <nav>
+        <a href="../seqs-n-tools/">AS Seqs &amp; Tools</a>
+        <a href="../drums-n-filters/">AS Drums &amp; Filters</a>
+        <a href="./" aria-current="page">AS FX Vol. 1</a>
+      </nav>
+    </header>
+
+    <section>
+      <h1>Welcome to AS Custom Works</h1>
+      <p>This is <span class="hl">AS FX Vol. 1 - Big Bang</span>, a paid but affordable pack of eight stereo effects for the Virtual Eurorack Studio application <a href="https://vcvrack.com/">VCV Rack 2</a>: a complete pedalboard with compressor, fuzz, chorus, tremolo, echo, reverb and graphic EQ, plus <span class="hl">Ouroboros</span>, a switcher that puts up to ten effects in any order and recalls them, with their settings, in 16 scenes. Made from the perspective of a user and musician, with our own sound processing written from scratch, a nice graphic user interface and small footprint.</p>
+    </section>
+
+    <section class="modules">
+      <h2>Modules:</h2>
+      <div class="module-imgs">
+        <img class="fx" src="img/modules.webp" alt="AS FX Vol. 1 - Big Bang modules">
+      </div>
+    </section>
+
+    <section class="download">
+      <h2>User manual: <a href="manual.html">AS FX Vol. 1 - Big Bang</a></h2>
+    </section>
+
+    <section class="download">
+      <h2>Purchase the module set for only US$25 at the official VCV Rack store: <a href="https://library.vcvrack.com/AS-FX-Vol-1-Big-Bang">AS FX Vol. 1 - Big Bang</a></h2>
+    </section>
+
+    <section class="changelog" id="changelog">
+      <h2>Changelog</h2>
+
+      <h3>2.0.0</h3>
+
+      <p>First release.</p>
+
+      <h4>New</h4>
+      <ul>
+        <li><strong>Ouroboros Switcher (28 HP).</strong> Stereo effects loop switcher with 10 send/return loops and 16 scenes. Each scene stores the loop order, which loops are on and the knob settings of the effect patched to each loop (recalled only where the same model is patched). Screen with drag-and-drop order, loop on/off tabs, automatic loop names and AS FX module colors. Edit and Live modes; Save, Save to another scene (also Shift+click), Revert and Reset Scene; unsaved changes kept with the patch. Scene knob with CV (16 steps), Next and Prev pads with trigger inputs, and a Loop Bypass trigger input for each loop. Its own MIDI input: learn a note or CC for Next, Prev, Bypass, Revert and each loop, and Program Change 0 to 15 picks scenes 1 to 16. Loop off with Tails or Cut. Copy scene from the context menu.</li>
+        <li><strong>Junia Chorus (12 HP).</strong> Stereo bucket-brigade style chorus with 1 to 3 voices. Rate, Depth, Feedback, Tone, Mix, Drive and Spread, each with a CV input; voice switch whose CV steps to the next position on each trigger. Modern and Vintage modes. Three factory presets.</li>
+        <li><strong>Atlas Compressor (14 HP).</strong> Stereo compressor with FET, Opto and VCA modes. Threshold, Ratio (FET steps up to All, fixed 3:1 in Opto, smooth in VCA), Make Up with an Auto button, Attack, Release, parallel Blend and an output Ceiling limiter. Backlit needle VU meter showing gain reduction, input or output, colored by mode. Mono sidechain input with highpass and Listen. Gain reduction CV output. Fourteen factory presets.</li>
+        <li><strong>Facsimile Echo (12 HP).</strong> Stereo echo with BBD and Tape voices. Time from 20 ms up to 1, 2 or 5 seconds, Feedback up to endless repeats, bipolar Filter (darker or thinner repeats), Mod (wow and flutter), Age (tape wear) and Mix, each with a CV input. Reverse repeats (switch with gate input), Stereo or Ping-pong, Hold and Clear with CV. Clock input with fifteen divisions chosen by the Time knob. Bypass with Trails (repeats with high feedback can fade out or keep going) or Cut. Fifteen factory presets.</li>
+        <li><strong>Monolith Fuzz (12 HP).</strong> Stereo fuzz with Muff, Face and Octave modes (switch with CV). Fuzz, Tone, Bias (down to a starved, sputtering fuzz) and Level; Blend replaces the fuzz lows with the clean lows below the X-Over frequency (60 Hz to 500 Hz); noise gate. CV for Fuzz, Tone, Bias and Blend. 2x, 4x or 8x oversampling. Fourteen factory presets.</li>
+        <li><strong>Aequo Graphic EQ (12 HP).</strong> Stereo 7-band graphic EQ with a guitar set (100 Hz to 6.4 kHz, octaves) and a bass set (50 Hz to 10 kHz) of frequencies, shown under the faders. Faders from -15 dB to +15 dB that stick at the center; bands that narrow as you push them, like a pedal EQ. Level with CV and a saturation LED; gentle output limiting. Bass low cut at 30 Hz (on by default, context menu). Twenty-one factory presets.</li>
+        <li><strong>Rainfall Reverb (12 HP).</strong> Stereo reverb with Spring, Plate and Hall types, three voicings each (Amp, '63 and Studio springs; Bright, Classic and Dark plates; Room, Hall and Cathedral). Dwell drives the tank (more grit and drip, volume kept even) with a saturation LED; Decay, Mix, Pre-delay, Low cut and High cut. CV for Dwell and Mix, and for Low cut and High cut (1V/octave). Crash button and trigger input that kick the spring or plate tank, with the strength set by the voltage (the hall ignores it). Bypass with Trails or Cut. Sixteen factory presets.</li>
+        <li><strong>Tremors Tremolo (12 HP).</strong> Stereo tremolo with Opto, Bias and Harmonic modes (switch with CV). Sine, Triangle or Square shape (switch with CV) with Skew; Spread from mono tremolo to auto-pan; X-Over for Harmonic mode (200 Hz to 2 kHz). CV for Rate, Depth, Skew, Spread and X-Over. Clock input with nine divisions chosen by the Rate knob, and Reset. Fourteen factory presets.</li>
+        <li><strong>All modules:</strong> latching bypass pad with CV and a click-free fade; mono input becomes stereo when only L is connected.</li>
+      </ul>
+    </section>
+
+    <div class="links">
+      <p>Found an issue and want to report it? You can do it <a href="https://github.com/AScustomWorks/ascustomworks.github.io/issues">here</a></p>
+      <p>Want the free and open source AS modules instead? Get them here: <a href="https://github.com/AScustomWorks/AS">AS modules</a></p>
+    </div>
+
+    <footer>&copy; 2017&ndash;2026 AS Custom Works</footer>
+  </div>
+</body>
+</html>
