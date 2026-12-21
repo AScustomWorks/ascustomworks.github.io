@@ -31,6 +31,7 @@ The top line shows the **SCENE** that's playing, the **LANE** on the screen and 
 - Drag the red handle above the bars to set the length of the lane.
 - Small marks above steps 1, 5, 9 and 13 show the beats.
 - Steps after the lane length, or after the end of the scene, are drawn dimmed: they don't play.
+- **SHIFT** arrows: move every step of the lane one place to the left or to the right, with all it holds (value, gate, gate length and probability). The step that falls off one end comes back at the other, inside the lane length. They work in the **VALUES** and **PROB** tabs.
 - **CHAIN** tab: the chain (see below).
 
 The step that's playing is drawn brighter, with a red gate.
@@ -108,12 +109,14 @@ With **CHAIN** on, **NEXT** jumps to the next block on the next clock.
 ##### Pause
 
 Press **PAUSE** to arrange your scenes and the chain while the rest of the patch keeps playing.
-A trigger at the **PAUSE** input does the same as pressing the pad: patch a gate from another sequencer to stop the sequence on cue and leave a freeze or a reverb tail ringing on its own.
+A trigger at the **PAUSE** input does the same as pressing the pad: one trigger pauses, the next one resumes. Patch it from another sequencer to stop the sequence on cue and leave a freeze or a reverb tail ringing on its own.
+With a gate, only its start counts: *Mosaic* stays paused after the gate ends, until the next one.
+A trigger that arrives together with the clock acts on that same beat: when it pauses, the sequence stays on the step before; when it resumes, the sequence starts right there.
 While paused, *Mosaic* ignores the clock, the **CV** outputs hold their voltage and no gates fire.
 Turn **SCENE** to show any scene on the screen and edit it, also with **CHAIN** on.
 
 Turn **PAUSE** off and the next clock plays step 1 (the first block, with **CHAIN** on).
-Turn it off just before the beat, or press **RESET** to line it up.
+Turn it off just before the beat or right on it, or press **RESET** to line it up.
 To pick up where it stopped instead, right-click the panel and set **"Resume after pause"** to **"Continue"**: the next clock plays the step after the one where you paused.
 Pressing **RESET**, turning **SCENE** or switching **CHAIN** while paused still starts again from step 1.
 
@@ -154,7 +157,7 @@ Under the lane letter:
   - **"Randomize gate lengths"** (each step its own random length, from 10% to 100% (tie)) and **"Reset gate lengths"** (every step follows the lane's **"Gate length"** again).
   - **"Randomize probabilities"** (about half the steps stay at 100%, the others get 20% to 90%) and **"Reset probabilities"** (all to 100%).
   - **"Reverse"**: plays the lane backwards for good: the steps inside the lane length swap places, with their values, gates, gate lengths and probabilities.
-  - **"Shift left"** and **"Shift right"**: move every step of the lane one place, with all it holds; the step that falls off one end comes back at the other, inside the lane length.
+  - **"Shift left"** and **"Shift right"**: the same as the **SHIFT** arrows on the screen.
   - Each randomize and reset changes only its own part of the steps, on all 16 steps.
 - **"Load lane pattern"**: ready-made shapes, rhythms, swells and arpeggios for the lane. They set the values and the length; gates and probabilities stay as they are. Shapes, rhythms and swells switch the lane to **Volts** and fit its range; arpeggios switch it to **Notes**. **"User"** lists your own patterns (see below).
 - **"Save lane as pattern..."**: saves the lane as your own pattern, to start new patches from it.
